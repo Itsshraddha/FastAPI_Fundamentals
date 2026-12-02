@@ -1,0 +1,65 @@
+
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "age": 21,
+      "gender": "Male",
+      "course": "Computer Science",
+      "year": 3,
+      "cgpa": 8.7,
+      "city": "Lucknow"
+    },
+    {
+      "id": 2,
+      "name": "Priya Verma",
+      "age": 20,
+      "gender": "Female",
+      "course": "Information Technology",
+      "year": 2,
+      "cgpa": 9.2,
+      "city": "Kanpur"
+    },
+    {
+      "id": 3,
+      "name": "Rahul Singh",
+      "age": 22,
+      "gender": "Male",
+      "course": "Mechanical Engineering",
+      "year": 4,
+      "cgpa": 7.8,
+      "city": "Delhi"
+    },
+    {
+      "id": 4,
+      "name": "Ananya Gupta",
+      "age": 19,
+      "gender": "Female",
+      "course": "Electronics Engineering",
+      "year": 1,
+      "cgpa": 8.9,
+      "city": "Jaipur"
+    },
+    {
+      "id": 5,
+      "name": "Karan Malhotra",
+      "age": 21,
+      "gender": "Male",
+      "course": "Computer Science",
+      "year": 3,
+      "cgpa": 6.5,
+      "city": "Mumbai"
+    },
+    {
+      "id": 6,
+      "name": "Sneha Mishra",
+      "age": 20,
+      "gender": "Female",
+      "course": "Data Science",
+      "year": 2,
+      "cgpa": 9.5,
+      "city": "Prayagraj"
+    }
+  ]
+}

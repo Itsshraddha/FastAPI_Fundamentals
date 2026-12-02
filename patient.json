@@ -1,0 +1,110 @@
+{
+  "101": {
+    "name": "Aarav Pandey",
+    "gender": "Male",
+    "age": 25,
+    "blood_group": "O+",
+    "weight": 75,
+    "height": 175.0,
+    "city": "Lucknow",
+    "phone": "9876500001",
+    "disease": "Fever",
+    "bmi": 0.0
+  },
+  "102": {
+    "name": "Priya Verma",
+    "gender": "Female",
+    "age": 30,
+    "blood_group": "B+",
+    "weight": 70,
+    "height": 160,
+    "bmi": 27.3,
+    "city": "Kanpur",
+    "phone": "9876500002",
+    "disease": "Diabetes"
+  },
+  "103": {
+    "name": "Rahul Singh",
+    "gender": "Male",
+    "age": 45,
+    "blood_group": "A+",
+    "weight": 75,
+    "height": 172,
+    "bmi": 25.4,
+    "city": "Delhi",
+    "phone": "9876500003",
+    "disease": "Hypertension"
+  },
+  "104": {
+    "name": "Sneha Gupta",
+    "gender": "Female",
+    "age": 22,
+    "blood_group": "AB+",
+    "weight": 65,
+    "height": 165,
+    "bmi": 23.9,
+    "city": "Jaipur",
+    "phone": "9876500004",
+    "disease": "Migraine"
+  },
+  "105": {
+    "name": "Aditya Mishra",
+    "gender": "Male",
+    "age": 19,
+    "blood_group": "O-",
+    "weight": 60,
+    "height": 170,
+    "bmi": 20.8,
+    "city": "Lucknow",
+    "phone": "9876500005",
+    "disease": "Asthma"
+  },
+  "106": {
+    "name": "Kavya Patel",
+    "gender": "Female",
+    "age": 35,
+    "blood_group": "B-",
+    "weight": 67,
+    "height": 158,
+    "bmi": 26.8,
+    "city": "Ahmedabad",
+    "phone": "9876500006",
+    "disease": "Anemia"
+  },
+  "107": {
+    "name": "Vikram Yadav",
+    "gender": "Male",
+    "age": 50,
+    "blood_group": "A-",
+    "weight": 70,
+    "height": 168,
+    "bmi": 24.8,
+    "city": "Varanasi",
+    "phone": "9876500007",
+    "disease": "Arthritis"
+  },
+  "108": {
+    "name": "Ananya Das",
+    "gender": "Female",
+    "age": 27,
+    "blood_group": "AB-",
+    "weight": 72,
+    "height": 162,
+    "bmi": 27.4,
+    "city": "Kolkata",
+    "phone": "9876500008",
+    "disease": "Fever"
+  },
+  "109": {
+    "name": "siya",
+    "gender": "female",
+    "age": 19,
+    "blood_group": "O+",
+    "weight": 58,
+    "height": 1.55,
+    "city": "Hardoi",
+    "phone": "876432456",
+    "disease": "allergy",
+    "bmi": 24.14
+  }
+}
